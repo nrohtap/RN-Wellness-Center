@@ -1,0 +1,342 @@
+body {
+  margin: 0;
+  padding: 0;
+  font-family: "Noto Sans Thai";
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+section {
+  scroll-margin-top: 100px;
+}
+
+/* Header Styles */
+.topbar {
+  background-color: #faf9f8;
+  padding: 10px 60px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  box-sizing: border-box;
+  z-index: 1000;
+}
+
+.topbar .logo {
+  display: flex;
+  align-items: center;
+  height: 100px;
+  gap: 10px;
+}
+
+.topbar .logo h1 {
+  font-family: "Geomini", sans-serif;
+  font-size: 24px;
+  color: #464646;
+}
+
+.topbar .logo img {
+  height: 50px;
+  margin-right: 10px;
+}
+
+.topbar nav ul {
+  list-style: none;
+  display: flex;
+  /* margin: 0;
+  padding: 0; */
+  gap: 30px;
+}
+
+.topbar nav ul li a {
+  text-decoration: none;
+  color: #272727;
+  font-weight: 400;
+  transition: color 0.3s;
+}
+
+/* Body Styles */
+.container {
+  display: flex;
+  flex-direction: column;
+  padding: 60px 100px;
+  gap: 50px;
+  margin-top: 120px;
+}
+
+#home {
+  padding: 200px 20px;
+  text-align: center;
+}
+
+#services {
+  padding: 40px 20px;
+  gap: 20px;
+}
+
+#services h2 {
+  font-size: 30px;
+  font-weight: 600;
+  margin-bottom: 20px;
+}
+
+#services p {
+  font-size: 15px;
+  max-width: 600px;
+}
+
+#services img {
+  width: 100%;
+  height: 400px;
+  object-fit: cover;
+}
+
+#services .service-cards {
+  display: flex;
+  justify-content: space-between;
+  margin: 40px 0;
+  gap: 40px;
+}
+
+#services .service-cards .card {
+  width: 350px;
+}
+
+#services .service-cards .card img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+}
+
+#health {
+  padding: 40px 20px;
+  gap: 20px;
+}
+
+#health h2 {
+  font-size: 30px;
+  font-weight: 600;
+  margin-bottom: 20px;
+}
+
+#health p {
+  font-size: 15px;
+  max-width: 600px;
+}
+
+#health img {
+  width: 100%;
+  height: 300px;
+  object-fit: cover;
+}
+
+#health .service-cards {
+  display: flex;
+  flex-direction: column;
+  margin: 40px 0;
+  gap: 40px;
+}
+
+#health .service-cards .card {
+  display: flex;
+  width: auto;
+  gap: 30px;
+}
+
+#health .service-cards .card p {
+  margin: 0;
+}
+
+#health .service-cards .card img {
+  width: 50%;
+  height: 200px;
+  object-fit: cover;
+}
+
+#nutrition {
+  padding: 40px 20px;
+  gap: 20px;
+}
+
+#nutrition h2 {
+  font-size: 30px;
+  font-weight: 600;
+  margin-bottom: 20px;
+}
+
+#nutrition p {
+  font-size: 15px;
+  max-width: 600px;
+}
+
+#nutrition .service-cards {
+  display: flex;
+  justify-content: space-between;
+  margin: 40px 0;
+  gap: 40px;
+}
+
+#nutrition .service-cards .card {
+  width: 350px;
+}
+
+#nutrition .service-cards .card img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+}
+
+#nursing {
+  padding: 40px 20px;
+  gap: 20px;
+}
+
+#nursing h2 {
+  font-size: 30px;
+  font-weight: 600;
+  margin-bottom: 20px;
+}
+
+#nursing p {
+  font-size: 15px;
+  max-width: 600px;
+}
+
+#nursing .service-cards {
+  display: flex;
+  justify-content: space-evenly;
+  margin: 40px 0;
+  gap: 40px;
+}
+
+#nursing .service-cards .card {
+  width: 350px;
+}
+
+#nursing .service-cards .card img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+}
+
+#rooms {
+  padding: 40px 20px;
+  gap: 20px;
+}
+
+#rooms h2 {
+  font-size: 30px;
+  font-weight: 600;
+  margin-bottom: 20px;
+}
+
+#rooms p {
+  font-size: 15px;
+  max-width: 600px;
+}
+
+#rooms .service-cards {
+  display: flex;
+  justify-content: center;
+  margin: 40px 0;
+  gap: 40px;
+}
+
+#rooms .service-cards .card {
+  width: 350px;
+}
+
+#rooms .service-cards .card img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+}
+
+#transport {
+  padding: 40px 20px;
+  gap: 20px;
+}
+
+#transport h2 {
+  font-size: 30px;
+  font-weight: 600;
+  margin-bottom: 20px;
+}
+
+#transport p {
+  font-size: 15px;
+  max-width: 600px;
+}
+
+#transport img {
+  width: 100%;
+  height: 400px;
+  object-fit: cover;
+}
+
+@media screen and (max-width: 768px) {
+  .topbar {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .topbar nav ul {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .container {
+    padding: 20px;
+  }
+
+  .service-cards {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .service-cards .card {
+    width: 100%;
+    max-width: 350px;
+  }
+}
+
+/* Footer Styles */
+footer {
+  background-color: #faf9f8;
+  padding: 20px 60px;
+}
+
+footer .footer-content {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  padding: 10px 40px;
+}
+
+.footer-links ul {
+  list-style: none;
+  font-weight: 400;
+  transition: color 0.3s;
+}
+
+.footer-links ul li a {
+  text-decoration: none;
+  color: #272727;
+  transition: color 0.3s;
+}
+
+.social-media {
+  gap: 10px;
+}
+
+.social-media h1 {
+  color: #272727;
+  font-size: 22px;
+  font-weight: 500;
+  transition: color 0.3s;
+}
