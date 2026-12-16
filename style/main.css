@@ -61,7 +61,7 @@ section {
   transition: color 0.3s;
 }
 
-.menu-toggle {
+/* .menu-toggle {
   display: none;
   margin-top: 0;
   padding: 0;
@@ -71,7 +71,7 @@ section {
   border: none;
   background: none;
   color: #5d5d5d;
-}
+} */
 
 /* Body Styles */
 .container {
