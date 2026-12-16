@@ -335,6 +335,8 @@ section {
   .menu-toggle {
     display: block;
     position: static;
+    border: none;
+    background: none;
     margin-top: 0;
     padding: 0;
     font-size: 28px;
