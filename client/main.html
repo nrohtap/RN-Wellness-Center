@@ -17,7 +17,7 @@
     </div>
     <nav>
       <ul>
-        <li><a href="#home">Home</a></li>
+        <li><a href="#home">หน้าหลัก</a></li>
         <li><a href="#services">ดูแลผู้ป่วย/ผู้สูงอายุ</a></li>
         <li><a href="#health">ฟื้นฟูดูแลสุขภาพ</a></li>
         <li><a href="#nutrition">อาหารด้านสุขภาพ</a></li>
@@ -26,6 +26,7 @@
         <li><a href="#transport">รถพยาบาล</a></li>
       </ul>
     </nav>
+    <button class="menu-toggle" id="menuToggle">⌄</button>
   </div>
 </header>
 <body>
@@ -146,6 +147,23 @@
       <p class="caption">Our dedicated team ensures the best care for your loved ones.</p>
     </section>
   </div>
+
+  <script>
+    const menuToggle = document.getElementById("menuToggle");
+    const topbar = document.querySelector(".topbar");
+
+    menuToggle.addEventListener("click", function () {
+
+        topbar.classList.toggle("active");
+
+        if (topbar.classList.contains("active")) {
+            menuToggle.textContent = "⌃";
+        } else {
+            menuToggle.textContent = "⌄";
+        }
+
+    });
+</script>
 </body>
 <footer>
   <div class="footer-content">

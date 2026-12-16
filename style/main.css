@@ -25,6 +25,7 @@ section {
   width: 100%;
   box-sizing: border-box;
   z-index: 1000;
+  height: auto;
 }
 
 .topbar .logo {
@@ -48,8 +49,8 @@ section {
 .topbar nav ul {
   list-style: none;
   display: flex;
-  /* margin: 0;
-  padding: 0; */
+  margin: 0;
+  padding: 0;
   gap: 30px;
 }
 
@@ -58,6 +59,18 @@ section {
   color: #272727;
   font-weight: 400;
   transition: color 0.3s;
+}
+
+.menu-toggle {
+  display: none;
+  margin-top: 0;
+  padding: 0;
+  align-self: flex-end;
+  font-size: 28px;
+  cursor: pointer;
+  border: none;
+  background: none;
+  color: #5d5d5d;
 }
 
 /* Body Styles */
@@ -280,16 +293,6 @@ section {
 }
 
 @media screen and (max-width: 768px) {
-  .topbar {
-    flex-direction: column;
-    align-items: flex-start;
-  }
-
-  .topbar nav ul {
-    flex-direction: column;
-    gap: 10px;
-  }
-
   .container {
     padding: 20px;
   }
@@ -302,6 +305,39 @@ section {
   .service-cards .card {
     width: 100%;
     max-width: 350px;
+  }
+
+  .topbar {
+    display: flex;
+    flex-direction: column;
+  }
+
+  .topbar .logo {
+    width: 100%;
+  }
+
+  .topbar nav {
+    display: none;
+    width: 100%;
+  }
+
+  .topbar.active nav {
+    display: block;
+  }
+
+  .topbar nav ul {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    padding: 20px 0;
+  }
+
+  .menu-toggle {
+    display: block;
+    position: static;
+    margin-top: 0;
+    padding: 0;
+    font-size: 28px;
   }
 }
 
